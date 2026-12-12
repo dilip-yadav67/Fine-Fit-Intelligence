@@ -1,0 +1,13 @@
+/* ===== AI Assistant ===== */
+.aichat { padding: 16px; }
+.aimsgs { display: flex; flex-direction: column; gap: 10px; min-height: 240px; max-height: 80vh; overflow-y: auto; padding: 4px; }
+.aiempty { margin: auto 0; text-align: center; color: var(--muted); }
+.aiempty .chips { justify-content: center; flex-wrap: wrap; }
+.bubble { max-width: 85%; padding: 10px 14px; border-radius: 12px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bubble.me { align-self: flex-end; background: var(--accent); color: var(--on-accent); border-bottom-right-radius: 4px; }
+.bubble.bot { align-self: flex-start; background: var(--w-soft); color: var(--text); border-bottom-left-radius: 4px; }
+.bubble.dim { color: var(--muted); }
+.aiform { display: flex; gap: 10px; margin-top: 6px; }
+.aiform input { flex: 1; min-width: 0; padding: 12px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; font: 16px Roboto, Arial, sans-serif; }
+.aiform input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+.aiform .sub { width: auto; margin-top: 0; padding: 12px 24px; font-size: 16px; }

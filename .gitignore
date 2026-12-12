@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Secrets - never upload these
+.env
+.env.*
+!.env.example
+
+# Backend data (users, passwords, login secret)
+server/data/db.json
+server/data/db.json.tmp
+server/data/db.json.broken-*
+server/data/secret.key
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

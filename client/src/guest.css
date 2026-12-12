@@ -1,0 +1,11 @@
+/* ===== Guest (demo) mode ===== */
+.guestbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; padding: 10px 5vw; background: var(--w-soft); border-bottom: 1px solid var(--line); font-size: 14px; text-align: center; }
+.guestbar b { color: var(--accent); }
+.guestbar button { background: var(--accent); color: var(--on-accent); border: 0; border-radius: 6px; padding: 7px 14px; font: 500 14px Roboto, Arial, sans-serif; cursor: pointer; }
+.locked { opacity: 0.55; }
+.or { display: flex; align-items: center; gap: 12px; margin: 20px 0 0; color: var(--muted); font-size: 13px; }
+.or::before, .or::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+
+/* Try demo: plain text button, no border, no fill */
+.sub.demo { margin-top: 8px; padding: 10px; background: none; border: 0; outline: 0; box-shadow: none; color: var(--muted); font-size: 16px; text-decoration: underline; text-underline-offset: 4px; }
+.sub.demo:hover:not(:disabled), .sub.demo:focus-visible { background: none; color: var(--text); }
